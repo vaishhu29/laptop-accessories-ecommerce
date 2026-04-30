@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="http://xmlns.jcp.org/xml/ns/javaee" version="3.1">
+    <display-name>TechGear Pro - Enterprise Edition</display-name>
+
+    <!-- Product Catalog Service -->
+    <servlet>
+        <servlet-name>CatalogService</servlet-name>
+        <servlet-class>com.ecommerce.ProductCatalogServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>CatalogService</servlet-name>
+        <url-pattern>/api/products</url-pattern>
+    </servlet-mapping>
+
+    <!-- Identity & Authentication Service -->
+    <servlet>
+        <servlet-name>AuthService</servlet-name>
+        <servlet-class>com.ecommerce.UserAuthenticationServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>AuthService</servlet-name>
+        <url-pattern>/api/auth/*</url-pattern>
+    </servlet-mapping>
+
+    <!-- Logistics & Order Management Service -->
+    <servlet>
+        <servlet-name>LogisticsService</servlet-name>
+        <servlet-class>com.ecommerce.LogisticsManagementServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>LogisticsService</servlet-name>
+        <url-pattern>/api/orders</url-pattern>
+    </servlet-mapping>
+
+    <welcome-file-list>
+        <welcome-file>index.html</welcome-file>
+    </welcome-file-list>
+</web-app>
