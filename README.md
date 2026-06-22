@@ -30,4 +30,4 @@
    Deploy the folder to your Tomcat `webapps` directory and visit `http://localhost:8080/laptop_accessories/`.
 
 ---
-**Developed with ❤️ by [Vaishnavi Chaudhari](https://github.com/vaishhu29)**
+**Developed by [Vaishnavi Chaudhari](https://github.com/vaishhu29)**
