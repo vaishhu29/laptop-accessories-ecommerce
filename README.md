@@ -7,7 +7,7 @@
 ## ✨ Core Features
 - **Elite UI/UX**: Custom "Midnight Deep" dark theme with React.js, Tailwind CSS, and glassmorphism.
 - **Massive Inventory**: Fully integrated database with **100+ premium accessories** (Bags, Mechanical Keyboards, RGB Cooling, SSDs, etc.).
-- **Humanized Backend**: Professional Java Servlet architecture designed for high maintainability and performance.
+- **Backend**: Professional Java Servlet architecture designed for high maintainability and performance.
 - **Secure Auth**: Full User Authentication system with Profile Management and session persistence.
 - **Logistics Ledger**: Complete checkout flow and order history tracking.
 - **Real-time Search**: Instant grid filtering across 100+ units.
