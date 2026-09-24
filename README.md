@@ -1,33 +1,94 @@
-# 🚀 TECHGEAR PRO | Elite Hardware E-commerce
+# Laptop Accessories E-commerce
 
-**TECHGEAR PRO** is a premium, full-stack e-commerce platform dedicated to high-end laptop accessories. Designed with a "Dark Tech" aesthetic, it offers a seamless shopping experience for professional creators and digital architects.
+A full-stack e-commerce web application for buying laptop accessories such as bags, keyboards, cooling pads, SSDs, and other computer accessories.
 
-![Project Preview](https://images.unsplash.com/photo-1593642632823-8f785ba67e45?w=1200)
+## Features
 
-## ✨ Core Features
-- **Elite UI/UX**: Custom "Midnight Deep" dark theme with React.js, Tailwind CSS, and glassmorphism.
-- **Massive Inventory**: Fully integrated database with **100+ premium accessories** (Bags, Mechanical Keyboards, RGB Cooling, SSDs, etc.).
-- **Backend**: Professional Java Servlet architecture designed for high maintainability and performance.
-- **Secure Auth**: Full User Authentication system with Profile Management and session persistence.
-- **Logistics Ledger**: Complete checkout flow and order history tracking.
-- **Real-time Search**: Instant grid filtering across 100+ units.
+* User registration and login
+* User profile management
+* Browse laptop accessories
+* Search and filter products
+* Product details
+* Shopping cart
+* Checkout and order placement
+* Order history
+* MySQL database integration
+* Session-based authentication
+* Responsive dark-themed interface
 
-## 🛠️ Technology Stack
-- **Frontend**: React.js (CDN), Tailwind CSS, FontAwesome.
-- **Backend**: Java Servlets (JSP/Enterprise standard).
-- **Database**: MySQL 8.0 with Relational Schema.
-- **Build System**: Custom `build.bat` for automated dependency management and compilation.
-- **Server**: Apache Tomcat 9.0.
+## Technology Used
 
-## 🚀 Quick Setup
-1. **Database Initialization**:
-   ```bash
-   mysql -u root -p < setup.sql
-   ```
-2. **Compilation**:
-   Run `build.bat` to synchronize all Java artifacts.
-3. **Deployment**:
-   Deploy the folder to your Tomcat `webapps` directory and visit `http://localhost:8080/laptop_accessories/`.
+* **Frontend:** React.js, Tailwind CSS, HTML, CSS, JavaScript
+* **Backend:** Java Servlets, JSP
+* **Database:** MySQL 8.0
+* **Server:** Apache Tomcat 9
+* **Build:** Batch script (`build.bat`)
 
----
-**Developed by [Vaishnavi Chaudhari](https://github.com/vaishhu29)**
+## Project Structure
+
+```text
+laptop-accessories-ecommerce/
+│
+├── WEB-INF/
+├── src/
+│   └── com/ecommerce/
+├── index.html
+├── setup.sql
+├── build.bat
+└── README.md
+```
+
+## Database Setup
+
+1. Install MySQL 8.0.
+2. Open MySQL.
+3. Run the `setup.sql` file:
+
+```bash
+mysql -u root -p < setup.sql
+```
+
+This will create the required database and tables.
+
+## How to Run
+
+### 1. Setup the Database
+
+Run:
+
+```bash
+mysql -u root -p < setup.sql
+```
+
+### 2. Compile the Project
+
+Run:
+
+```bash
+build.bat
+```
+
+### 3. Deploy on Tomcat
+
+Copy the project folder into the Tomcat `webapps` directory.
+
+Start Apache Tomcat and open:
+
+```text
+http://localhost:8080/laptop_accessories/
+```
+
+## Project Highlights
+
+* Java Servlet-based backend
+* MySQL database for storing users, products, and orders
+* Search and filtering for products
+* Complete shopping and checkout flow
+* Order history for users
+* Simple dark-themed user interface
+
+## Developer
+
+**Vaishnavi Chaudhari**
+
+GitHub: https://github.com/vaishhu29
